@@ -9,8 +9,13 @@ Welcome to the docs wiki!
 
 ## storing hierarchical data in a relational database
 
-One more Nested Intervals vs. Adjacency List comparison: the best comparison of Adjacency List, Materialized Path, Nested Set and Nested Interval I've found.
+[https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database](https://stackoverflow.com/questions/4048151/what-are-the-options-for-storing-hierarchical-data-in-a-relational-database)
 
 ## How key-based cache expiration works
 
 [https://signalvnoise.com/posts/3113-how-key-based-cache-expiration-works](https://signalvnoise.com/posts/3113-how-key-based-cache-expiration-works)
+
+## nosql systems 
+
+[https://blog.nahurst.com/visual-guide-to-nosql-systems](https://blog.nahurst.com/visual-guide-to-nosql-systems)
+
