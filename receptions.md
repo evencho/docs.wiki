@@ -31,4 +31,4 @@
 [http://forum.kulinar.bg/viewtopic.php?f=2&t=624]
 
 ### Бурито
-[пилешко бурито|]
+[[пилешко бурито|https://github.com/evencho/docs/blob/main/Rick%20Stein's%20Chicken%20Burritos%20with%20Pico%20de%20Gallo%20Salsa.pdf]]
